@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#819A91",
+              secondary: "#E4EFE7",
+              cardbg: "#BAC095",
+              blue: "#007acc",
+              dark: "#2d2d30",
+              darklight: "#3e3e42",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="sticky top-0 shadow">
+      <h1 class="text-center text-white py-1 bg-gray-600 container mx-auto">
+        Notice
+      </h1>
+      <div
+        class="container mx-auto flex justify-between py-4 pl-10 pr-10 bg-primary shadow items-center"
+      >
+        <div>Logo</div>
+        <nav class="hidden sm:block">
+          <div class="flex space-x-5">
+            <div>
+              <a href="" class="text-secondary font-medium hover:text-dark"
+                >Home</a
+              >
+            </div>
+            <div>
+              <a href="" class="text-secondary font-medium hover:text-dark"
+                >About</a
+              >
+            </div>
+            <div>
+              <a href="" class="text-secondary font-medium hover:text-dark"
+                >Products</a
+              >
+            </div>
+            <div>
+              <a href="" class="text-secondary font-medium hover:text-dark"
+                >Services</a
+              >
+            </div>
+            <div>
+              <a href="" class="text-secondary font-medium hover:text-dark"
+                >Blogs</a
+              >
+            </div>
+            <div>
+              <a href="" class="text-secondary font-medium hover:text-dark"
+                >Contact</a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="flex space-x-5">
+          <i class="fa-regular fa-moon text-secondary hover:text-dark"></i>
+          <i
+            class="fa-solid fa-cart-shopping text-secondary hover:text-dark"
+          ></i>
+          <i class="fa-solid fa-bars text-secondary hover:text-dark"></i>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="w-full h-screen container mx-auto bg-gradient-to-r from-[#e6dac8] to-[#ded1ba] px-10 py-10 "
+      >
+        <div
+          class="flex flex-col mb-5 space-y-5 md:flex-row space-x-5 items-center"
+        >
+          <div class="md:w-1/2">
+            <h1 class="text-4xl mb-5 md:5xl font-bold text-dark">
+              Innovative <span class="text-blue">Techno</span> Products
+            </h1>
+            <p class="text-lg text-darklight text-justify mb-5">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione
+              ea dolore, culpa blanditiis veritatis eos quod repellat aut
+              eveniet quidem commodi explicabo accusamus magni, repellendus
+              saepe, quis reiciendis vero corporis!
+            </p>
+            <div class="flex space-x-5">
+              <button
+                class="bg-blue text-white text-lg text-medium rounded-lg py-2 px-6 hover:bg-primary border border-blue transition duration 300"
+              >
+                Shop Now
+              </button>
+              <button
+                class="bg-primary text-white text-lg text-medium rounded-lg py-2 px-6 hover:bg-blue border border-white transition duration 300"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <img
+              class="rounded-2xl shadow-lg object-cover"
+              src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?q=80&w=800"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#f4f1ea] py-10">
+        <h2 class="text-center text-3xl text-dark font-bold">
+          Why Shop With Us
+        </h2>
+        Features: Why choose Us?
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#c9c2b2]">
+        Popular Products
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#faf9f6]">
+        Best Seller
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#ded1ba]">
+        MObile Phones
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#f4efe6]">
+        Form
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#d1cbc5]">
+        CTA
+      </section>
+      <section class="w-full h-screen container mx-auto bg-[#dadadd]">
+        Testimonials
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>
