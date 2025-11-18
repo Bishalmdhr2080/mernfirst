@@ -31,7 +31,7 @@
   <h1 class="text-center text-white py-1 bg-gray-600 w-full ">
     Notice
   </h1>
-  <header class="sticky top-0 shadow-lg bg-primary">
+  <header class="sticky top-0 shadow-lg bg-primary z-50">
 
     <div class="container mx-auto shadow-lg">
 
@@ -83,20 +83,25 @@
               aut eveniet quidem commodi explicabo accusamus magni,
               repellendus saepe, quis reiciendis vero corporis!
             </p>
-            <div class="flex space-x-5">
+            <div class="flex space-x-5 mb-5">
               <button
-                class="bg-blue text-white text-lg text-medium rounded-lg py-2 px-6 hover:bg-primary border border-blue transition duration 300">
+                class="bg-blue text-white text-md text-medium rounded-lg py-2 px-4 hover:bg-primary border border-blue transition duration 300">
                 Shop Now
               </button>
               <button
-                class="bg-primary text-white text-lg text-medium rounded-lg py-2 px-6 hover:bg-blue border border-white transition duration 300">
+                class="bg-primary text-white text-md text-medium rounded-lg py-2 px-4 hover:bg-blue border border-white transition duration 300">
                 Learn More
               </button>
             </div>
           </div>
-          <div class="md:w-1/2">
-            <img class="rounded-2xl shadow-lg object-cover h-[50vh] md:h-[75vh] overflow-hidden shadow-lg"
-              src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?q=80&w=800" alt="" />
+          <div class="md:w-1/2 z-0">
+            <div class="relative w-full max-w-md z-0">
+              <div class="absolute -left-5 -top-5 w-full h-full bg-secondary rounded-2xl "></div>
+              <img class="relative rounded-2xl shadow-lg object-cover overflow-hidden shadow-lg"
+                src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?q=80&w=800" alt="" />
+            </div>
+
+
           </div>
         </div>
       </div>
@@ -113,11 +118,13 @@
         <!-- card -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-x-10 ">
           <div
-            class="bg-secondary w-full py-10 px-10 space-y-5 rounded-xl shadow-lg hover:-translate-y-1 transition-transform duration-300 ease-out">
+            class="bg-secondary w-full py-10 px-10 space-y-2 rounded-xl shadow-lg hover:-translate-y-1 transition-transform duration-300 ease-out flex flex-col items-center">
             <div class="rounded-full bg-primary/10  h-14 w-14 flex items-center justify-center"><i
                 class="fa-solid fa-truck-fast text-xl text-blue"></i></div>
-            <div class="space-y-2">
+            <div>
               <h3 class="text-2xl font-medium text-dark">Free Shipping</h3>
+            </div>
+            <div>
               <p class="text-darklight">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, reiciendis.
               </p>
             </div>
@@ -517,11 +524,78 @@
 
           </div>
         </div>
-
-
       </div>
+    </section>
+
+    <section class="bg-[#525252] w-full ">
+      <div class="container mx-auto py-10 px-10">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+          <div>
+            <h3 class="text-lg font-medium text-white ">Techno</h3>
+            <div>
+              <span class="text-white/50">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis unde
+                velit iure debitis magni porro quam minima quas veritatis alias.</span>
+            </div>
 
 
+            <div class=" flex space-x-5 pb-10 pt-5">
+              <div class="bg-white/50 h-9 w-9 rounded-full flex items-center justify-center hover:bg-white">
+                <i class="fa-brands fa-facebook text-lg text-blue "></i>
+              </div>
+              <div class="bg-white/50 h-9 w-9 rounded-full flex items-center justify-center hover:bg-white">
+                <i class="fa-brands fa-tiktok text-lg text-blue "></i>
+              </div>
+              <div class="bg-white/50 h-9 w-9 rounded-full flex items-center justify-center hover:bg-white">
+                <i class="fa-brands fa-instagram text-lg text-blue "></i>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div>
+              <h3 class="text-lg font-medium text-white ">Quick links</h3>
+            </div>
+            <div class="flex flex-col space-y-2 pb-10">
+              <span class="text-white/50">Home</span>
+              <span class="text-white/50">About</span>
+              <span class="text-white/50">Products</span>
+              <span class="text-white/50">Blogs</span>
+              <span class="text-white/50">Contact</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-medium text-white ">Customer Services</h3>
+            <div class="flex flex-col space-y-2 pb-10">
+              <span class="text-white/50">Privacy Policy</span>
+              <span class="text-white/50">Terms of Service</span>
+              <span class="text-white/50">FAQs</span>
+              <span class="text-white/50">Support Center</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-medium text-white ">We Accept</h3>
+            <div class="flex space-x-5 pb-10">
+              <div class="bg-white/50 px-2 rounded text-xl hover:bg-white">
+                <i class="fa-brands fa-cc-visa text-blue "></i>
+              </div>
+              <div class="bg-white/50 px-2 rounded text-xl hover:bg-white">
+                <i class="fa-brands fa-cc-paypal text-[#1f264f] text-xl"></i>
+              </div>
+              <div class="bg-white/50 px-2 rounded text-xl hover:bg-white">
+                <i class="fa-brands fa-cc-apple-pay  text-black text-xl"></i>
+              </div>
+              <div class="bg-white/50 px-2 rounded text-xl hover:bg-white">
+                <i class="fa-brands fa-cc-mastercard text-red-500 text-xl"></i>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
 
     </section>
   </main>
